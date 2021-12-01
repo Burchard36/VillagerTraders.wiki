@@ -6,3 +6,4 @@
 # Configuration
 
 * [Default Config Explained](https://github.com/Burchard36/VillagerTraders/wiki/Default-Config-Explained---All-Fields-Explained)
+* [Creating a villager Trade!](https://github.com/Burchard36/VillagerTraders/wiki/Creating-a-villager-trade!)
