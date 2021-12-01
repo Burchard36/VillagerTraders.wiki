@@ -84,4 +84,4 @@ this field [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/Vil
 
 # `villager_trade_options`
 
-This is the JsonArray the stores the actual trade configurations, please view [here]() to see how to create trades!
+This is the JsonArray the stores the actual trade configurations, please view [here](https://github.com/Burchard36/VillagerTraders/wiki/Creating-a-villager-trade) to see how to create trades!
