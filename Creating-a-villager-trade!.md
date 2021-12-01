@@ -33,7 +33,7 @@
   ]
 ```
 
-The fields for this object are explained [here]()
+The fields for this object are explained [here](https://github.com/Burchard36/VillagerTraders/wiki/Creating-a-villager-trade!#creating-a-vanilla-villager-trade)
 
 # Example MMO Items Trade
 
@@ -67,7 +67,7 @@ The fields for this object are explained [here]()
   ]
 ```
 
-The fields for this object are explained [here]()
+The fields for this object are explained [here](https://github.com/Burchard36/VillagerTraders/wiki/Creating-a-villager-trade!#creating-a-mmo-items-trade)
 
 # Example Custom Items Trade
 
@@ -99,7 +99,7 @@ The fields for this object are explained [here]()
     }
   ]
 ```
-The fields for this object are explained [here]()
+The fields for this object are explained [here](https://github.com/Burchard36/VillagerTraders/wiki/Creating-a-villager-trade!#creating-a-mmo-items-trade)
 
 # Creating a Vanilla Villager Trade
 
