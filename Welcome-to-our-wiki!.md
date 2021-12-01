@@ -12,4 +12,4 @@ This plugin will allow you to take NPC's from Citizens 2 and customize trades on
 
 # Quick Notice
 
-This plugins configuration does not use YAML, instead it uses JSOn, if you do not know how to use JSON then please refer the [this](https://www.youtube.com/watch?v=iiADhChRriM) guide
+This plugins configuration does not use YAML, instead it uses JSON, if you do not know how to use JSON then please refer the [this](https://www.youtube.com/watch?v=iiADhChRriM) guide
