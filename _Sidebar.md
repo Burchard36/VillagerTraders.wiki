@@ -1,4 +1,8 @@
 # Plugin Overview
 
 * [Welcome Page](https://github.com/Burchard36/VillagerTraders/wiki/Welcome-to-our-wiki!)
-* [Installation]()
+* [Installation](https://github.com/Burchard36/VillagerTraders/wiki/How-to-install-the-Plugin)
+
+# Configuration
+
+* [Default Config Explained]()
